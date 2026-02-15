@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Morse.Api", "Morse.Api\Morse.Api.csproj", "{91094A6B-2075-46B0-8B25-0F15ED76D393}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Morse.Core", "Morse.Core\Morse.Core.csproj", "{368D98B6-EE38-4AD1-8C8B-E1138BBD8793}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Morse.Core.Business", "Morse.Core.Business\Morse.Core.Business.csproj", "{2F414161-E66D-4EE0-A79F-4C9040CF3C20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Morse.Business", "Morse.Business\Morse.Business.csproj", "{31266EBB-01B3-467C-B97D-54F786C6E33E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Morse.Infrastructure", "Morse.Infrastructure\Morse.Infrastructure.csproj", "{DA879927-1751-472D-A28E-C791E802A022}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Morse.Sync", "Morse.Sync\Morse.Sync.csproj", "{E0EE4BB1-8347-4835-9B47-60BC2B4E1F00}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{91094A6B-2075-46B0-8B25-0F15ED76D393}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91094A6B-2075-46B0-8B25-0F15ED76D393}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91094A6B-2075-46B0-8B25-0F15ED76D393}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91094A6B-2075-46B0-8B25-0F15ED76D393}.Release|Any CPU.Build.0 = Release|Any CPU
+		{368D98B6-EE38-4AD1-8C8B-E1138BBD8793}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{368D98B6-EE38-4AD1-8C8B-E1138BBD8793}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{368D98B6-EE38-4AD1-8C8B-E1138BBD8793}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{368D98B6-EE38-4AD1-8C8B-E1138BBD8793}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F414161-E66D-4EE0-A79F-4C9040CF3C20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F414161-E66D-4EE0-A79F-4C9040CF3C20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F414161-E66D-4EE0-A79F-4C9040CF3C20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F414161-E66D-4EE0-A79F-4C9040CF3C20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31266EBB-01B3-467C-B97D-54F786C6E33E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31266EBB-01B3-467C-B97D-54F786C6E33E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31266EBB-01B3-467C-B97D-54F786C6E33E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31266EBB-01B3-467C-B97D-54F786C6E33E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA879927-1751-472D-A28E-C791E802A022}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA879927-1751-472D-A28E-C791E802A022}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA879927-1751-472D-A28E-C791E802A022}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA879927-1751-472D-A28E-C791E802A022}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E0EE4BB1-8347-4835-9B47-60BC2B4E1F00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0EE4BB1-8347-4835-9B47-60BC2B4E1F00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0EE4BB1-8347-4835-9B47-60BC2B4E1F00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0EE4BB1-8347-4835-9B47-60BC2B4E1F00}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

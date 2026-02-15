@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Morse.Core\Morse.Core.csproj" />
+    <ProjectReference Include="..\Morse.Core.Business\Morse.Core.Business.csproj" />
+    <ProjectReference Include="..\Morse.Infrastructure\Morse.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

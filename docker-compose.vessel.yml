@@ -1,0 +1,35 @@
+version: "3.8"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Morse.Api/Dockerfile
+    ports:
+      - "5001:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Vessel
+      - MORSE_JWT_SECRET=${MORSE_JWT_SECRET:-MorseVesselSecretKey_ChangeInProduction_32chars!}
+    volumes:
+      - morse_vessel_db:/app/data
+    networks:
+      - morse-vessel-net
+
+  sync:
+    build:
+      context: .
+      dockerfile: Morse.Sync/Dockerfile
+    environment:
+      - DOTNET_ENVIRONMENT=Vessel
+      - Sync__CloudApiUrl=http://host.docker.internal:5000
+      - Sync__SyncIntervalMinutes=1
+    volumes:
+      - morse_vessel_db:/app/data
+    networks:
+      - morse-vessel-net
+
+volumes:
+  morse_vessel_db:
+
+networks:
+  morse-vessel-net:

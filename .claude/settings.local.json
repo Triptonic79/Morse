@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet restore:*)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet tool list:*)",
+      "Bash(dotnet tool install:*)",
+      "Bash(export PATH=\"$PATH:/Users/christosgeorgiou/.dotnet/tools\")",
+      "Bash(dotnet ef migrations add:*)",
+      "Bash(dotnet add:*)",
+      "Bash(shasum:*)",
+      "Read(//Users/christosgeorgiou/Developer/Morse/**)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+@Morse.Api_HostAddress = http://localhost:5241
+
+GET {{Morse.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
